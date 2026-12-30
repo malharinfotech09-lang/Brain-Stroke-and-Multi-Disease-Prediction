@@ -1,0 +1,98 @@
+{% extends 'diagnosis/base.html' %}
+{% block content %}
+<div class="workspace">
+  <div class="heading"><div><p class="eyebrow">Medical imaging &amp; NLP · Academic project</p><h1>Brain stroke &amp; multi-disease analysis</h1><p>Choose Brain Stroke or Multi-Disease to explore model predictions and their evidence.</p></div><div class="status">Educational mode</div></div>
+  <div class="notice"><strong>For demonstration only.</strong> Included models use synthetic data. Highlights and scores are not medical findings. Do not upload identifiable patient data.</div>
+  <nav class="compartment-tabs" aria-label="Analysis modules">
+    <a class="compartment {% if active_module == 'brain' %}selected{% endif %}" href="?module=brain">Brain Stroke <small>Image processing &amp; CNN</small></a>
+    <a class="compartment {% if active_module == 'multi' %}selected{% endif %}" href="?module=multi">Multi-Disease <small>Text classification &amp; Random Forest</small></a>
+  </nav>
+  <form method="post" enctype="multipart/form-data" class="analysis-form">
+    {% csrf_token %}{{ form.non_field_errors }}
+    <input type="hidden" name="module" value="{{ active_module }}">
+    <div class="input-grid" style="grid-template-columns: 1fr">
+      {% if active_module == 'brain' %}
+      <section class="panel">
+        <div class="module-heading"><div class="module-icon">CT</div><div><h2>Brain scan</h2><p>Grayscale · Binary · CNN attribution</p></div></div>
+        <label for="{{ form.scan.id_for_label }}">Upload image</label>
+        {{ form.scan }}{{ form.scan.errors }}
+        <small>PNG / JPG · up to 8 MB</small>
+        <label for="{{ form.sample.id_for_label }}">Or choose a practice scan</label>
+        {{ form.sample }}{{ form.sample.errors }}
+        <div class="threshold-box"><label for="{{ form.threshold.id_for_label }}">Binary threshold</label>{{ form.threshold }}{{ form.threshold.errors }}<small>Default: 127 (foreground pixels above this value).</small></div>
+        <label class="check">{{ form.demo_model }} Run the CNN demonstration on my uploaded image</label><small>For practice images only. Uncheck to run preprocessing without a model result.</small>
+      </section>
+      {% else %}
+      <input type="hidden" name="threshold" value="127">
+      <section class="panel">
+        <div class="module-heading"><div class="module-icon teal">RF</div><div><h2>Multi-disease text</h2><p>TF-IDF · Random Forest</p></div></div>
+        <label for="{{ form.note.id_for_label }}">Practice note</label>
+        {{ form.note }}{{ form.note.errors }}
+        <label for="{{ form.note_file.id_for_label }}">Or upload a text file</label>
+        {{ form.note_file }}{{ form.note_file.errors }}
+        <label for="{{ form.text_sample.id_for_label }}">Or choose a fictional note</label>
+        {{ form.text_sample }}{{ form.text_sample.errors }}
+        <small>One note source at a time. Max 3,000 characters.</small>
+      </section>
+      {% endif %}
+    </div>
+    <div class="actions"><button class="button primary" type="submit">Run {% if active_module == "brain" %}brain stroke{% else %}multi-disease{% endif %} analysis</button><a class="button secondary" href="?module={{ active_module }}">Clear</a></div>
+  </form>
+  {% if image_error %}<div class="notice error">{{ image_error }}</div>{% endif %}
+  {% if text_error %}<div class="notice error">{{ text_error }}</div>{% endif %}
+  {% if image_result %}
+    <section class="results">
+      <div class="result-heading"><div><h2>Image processing results</h2><p>{% if image_result.synthetic %}Synthetic brain phantom{% else %}Uploaded raster image{% endif %} · threshold {{ image_result.threshold }}</p></div><span class="tag">Image pipeline</span></div>
+      {% if image_result.xai %}
+      <div class="model-verdict"><p>Brain stroke pattern?</p><h3>{{ image_result.xai.answer }} — model leaning</h3><strong>{{ image_result.xai.verdict }}</strong><p>{{ image_result.xai.reason }}</p><small>Synthetic demo only. Not a medical diagnosis.</small></div>
+      {% endif %}
+      <div class="stage-grid">
+        {% for stage in image_result.stages %}<figure class="stage"><img src="{{ stage.image }}" alt="{{ stage.title }}"><figcaption><strong>{{ stage.title }}</strong><span>{{ stage.subtitle }}</span></figcaption></figure>{% endfor %}
+      </div>
+      <p class="explanation">{{ image_result.description }}</p>
+      {% if image_result.model_message %}<div class="notice error">{{ image_result.model_message }}</div>{% endif %}
+      {% if image_result.xai %}
+        <section class="xai-panel">
+          <p class="eyebrow">Explainable AI · stroke vs normal</p>
+          <h3>{{ image_result.xai.verdict }}</h3>
+          <p>{{ image_result.xai.reason }}</p>
+          <div class="xai-comparison"><div><span>Stroke-pattern score</span><strong>{{ image_result.xai.stroke }}</strong></div><div><span>Normal-pattern score</span><strong>{{ image_result.xai.normal }}</strong></div></div>
+          <h4>Why did the model predict this?</h4>
+          {% if image_result.xai.region %}
+          <div class="xai-evidence"><div><h4>Grad-CAM attention</h4><p>The strongest contiguous positive attribution is outlined in the {{ image_result.xai.region.location }} part of the displayed image. These are image-relative coordinates, not anatomical.</p><p class="small">Patch mean intensity {{ image_result.xai.region.patch_mean }}/255; neighboring ring {{ image_result.xai.region.ring_mean }}/255. These are image statistics, not medical findings.</p></div>
+          <div><h4>Occlusion sensitivity test</h4><p><strong>{{ image_result.xai.region.before }}</strong> original score → <strong>{{ image_result.xai.region.after }}</strong> after replacing the patch.</p><p>{{ image_result.xai.region.effect }}</p></div></div>
+          {% else %}<p>No positive attribution was found; the region test is unavailable.</p>{% endif %}
+          <p class="small">This calculation-based explanation is about a synthetic-data model, not proof of stroke. The 65% cutoff is illustrative, not clinically validated. The white box is a test patch, not a lesion boundary.</p>
+        </section>
+      {% endif %}
+      {% if image_result.scores %}
+        <div class="prediction"><div><p class="eyebrow">CNN demo result</p><h3>{{ image_result.top.name }}</h3><p>Model score: {{ image_result.top.score }}% · Training source: {{ image_result.source }}</p><p class="small">Not a probability of a real medical condition.</p></div>
+          <div class="scores">{% for score in image_result.scores %}<div class="score"><div><span>{{ score.name }}</span><strong>{{ score.score }}%</strong></div><progress max="100" value="{{ score.score }}"></progress></div>{% endfor %}</div>
+        </div>
+      {% endif %}
+    </section>
+  {% endif %}
+  {% if text_result %}
+    <section class="results">
+      <div class="result-heading"><div><h2>Text classification results</h2><p>TF-IDF + Random Forest · {{ text_result.source }}</p></div><span class="tag">Text pipeline</span></div>
+      <div class="prediction"><div><p class="eyebrow">Random Forest demo result</p><h3>{{ text_result.top.name }}</h3><p>Model score: {{ text_result.top.score }}%</p><p class="small">A single example category, not a diagnosis.</p><details><summary>View submitted practice note</summary><p>{{ text_result.note }}</p></details></div>
+      <div class="scores">{% for score in text_result.scores %}<div class="score"><div><span>{{ score.name }}</span><strong>{{ score.score }}%</strong></div><progress max="100" value="{{ score.score }}"></progress></div>{% endfor %}</div></div>
+      <section class="xai-panel">
+        <h3>Why this disease prediction?</h3>
+        <p>The Random Forest selected {{ text_result.xai.target }} with a {{ text_result.xai.score }} demo score. We tested {{ text_result.xai.tested }} recognized words and phrases by removing each model feature and rerunning the classifier.</p>
+        {% if text_result.xai.features %}
+        <div class="xai-text-table">{% for feature in text_result.xai.features %}<div><strong>{{ feature.term }}</strong><p>{{ feature.before }} → {{ feature.after }} ({{ feature.drop }} percentage-point decrease)</p></div>{% endfor %}</div>
+        {% else %}<p>No tested feature meaningfully decreased the winning score.</p>{% endif %}
+        <p class="small">This describes learned feature associations in fictional training notes, not clinical causes or evidence of a disease.</p>
+      </section>
+    </section>
+  {% endif %}
+  {% if image_result and text_result %}<p class="notice">Both modules ran independently. The combined view does not fuse model scores or establish a diagnosis.</p>{% endif %}
+  <section class="panel model-info"><h2>Model evaluation</h2><p>Measured on held-out groups. Synthetic evaluation measures only the fictional dataset.</p>
+    <div class="eval-grid">
+      <div><span>CNN image classifier</span><strong>{% if image_metrics %}{% widthratio image_metrics.report.accuracy 1 100 %}%{% else %}Not trained{% endif %}</strong><small>{{ image_metrics.test_records|default:"0" }} held-out samples · {{ image_metrics.training_source|default:"no model" }}</small></div>
+      <div><span>Random Forest text classifier</span><strong>{% if text_metrics %}{% widthratio text_metrics.report.accuracy 1 100 %}%{% else %}Not trained{% endif %}</strong><small>{{ text_metrics.test_records|default:"0" }} held-out samples · {{ text_metrics.training_source|default:"no model" }}</small></div>
+    </div>
+  </section>
+</div>
+{% endblock %}

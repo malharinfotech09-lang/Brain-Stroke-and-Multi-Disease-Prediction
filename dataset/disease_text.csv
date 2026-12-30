@@ -1,0 +1,401 @@
+text,disease,group_id
+Synthetic example: frequent urination; blurred vision; increased thirst; reported in fictional chart.,diabetes,text_diabetes_000
+Synthetic example: increased thirst; frequent urination; persistent fatigue; recorded today.,diabetes,text_diabetes_001
+Demo record: frequent urination; increased thirst; unexplained weight change; noted at review.,diabetes,text_diabetes_002
+Demo record: dry mouth; frequent urination; increased thirst; recorded today.,diabetes,text_diabetes_003
+Demo record: increased thirst; persistent fatigue; blurred vision; noted at review.,diabetes,text_diabetes_004
+Fictional record: unexplained weight change; blurred vision; increased thirst; recorded today.,diabetes,text_diabetes_005
+Demo record: increased thirst; dry mouth; blurred vision; reported in fictional chart.,diabetes,text_diabetes_006
+Demo record: persistent fatigue; increased thirst; unexplained weight change; reported in fictional chart.,diabetes,text_diabetes_007
+Practice note: dry mouth; increased thirst; persistent fatigue; recorded today.,diabetes,text_diabetes_008
+Demo record: increased thirst; unexplained weight change; dry mouth; noted at review.,diabetes,text_diabetes_009
+Fictional record: persistent fatigue; blurred vision; frequent urination; recorded today.,diabetes,text_diabetes_010
+Practice note: unexplained weight change; blurred vision; frequent urination; documented for practice.,diabetes,text_diabetes_011
+Fictional record: blurred vision; dry mouth; frequent urination; noted at review.,diabetes,text_diabetes_012
+Demo record: persistent fatigue; unexplained weight change; frequent urination; documented for practice.,diabetes,text_diabetes_013
+Fictional record: frequent urination; dry mouth; persistent fatigue; reported in fictional chart.,diabetes,text_diabetes_014
+Demo record: frequent urination; unexplained weight change; dry mouth; recorded today.,diabetes,text_diabetes_015
+Synthetic example: blurred vision; persistent fatigue; unexplained weight change; reported in fictional chart.,diabetes,text_diabetes_016
+Synthetic example: blurred vision; dry mouth; persistent fatigue; noted at review.,diabetes,text_diabetes_017
+Practice note: dry mouth; blurred vision; unexplained weight change; documented for practice.,diabetes,text_diabetes_018
+Synthetic example: dry mouth; persistent fatigue; unexplained weight change; recorded today.,diabetes,text_diabetes_019
+Fictional record: persistent fatigue; blurred vision; increased thirst; frequent urination; recorded today.,diabetes,text_diabetes_020
+Fictional record: blurred vision; frequent urination; increased thirst; unexplained weight change; noted at review.,diabetes,text_diabetes_021
+Demo record: frequent urination; increased thirst; dry mouth; blurred vision; recorded today.,diabetes,text_diabetes_022
+Synthetic example: increased thirst; persistent fatigue; unexplained weight change; frequent urination; reported in fictional chart.,diabetes,text_diabetes_023
+Fictional record: increased thirst; frequent urination; persistent fatigue; dry mouth; documented for practice.,diabetes,text_diabetes_024
+Synthetic example: frequent urination; dry mouth; unexplained weight change; increased thirst; noted at review.,diabetes,text_diabetes_025
+Synthetic example: persistent fatigue; blurred vision; unexplained weight change; increased thirst; documented for practice.,diabetes,text_diabetes_026
+Synthetic example: dry mouth; increased thirst; persistent fatigue; blurred vision; noted at review.,diabetes,text_diabetes_027
+Demo record: increased thirst; blurred vision; unexplained weight change; dry mouth; reported in fictional chart.,diabetes,text_diabetes_028
+Fictional record: unexplained weight change; dry mouth; persistent fatigue; increased thirst; documented for practice.,diabetes,text_diabetes_029
+Demo record: blurred vision; frequent urination; unexplained weight change; persistent fatigue; noted at review.,diabetes,text_diabetes_030
+Practice note: persistent fatigue; frequent urination; dry mouth; blurred vision; recorded today.,diabetes,text_diabetes_031
+Synthetic example: unexplained weight change; frequent urination; blurred vision; dry mouth; reported in fictional chart.,diabetes,text_diabetes_032
+Fictional record: dry mouth; unexplained weight change; persistent fatigue; frequent urination; reported in fictional chart.,diabetes,text_diabetes_033
+Practice note: dry mouth; unexplained weight change; persistent fatigue; blurred vision; documented for practice.,diabetes,text_diabetes_034
+Synthetic example: blurred vision; increased thirst; frequent urination; reported in fictional chart.,diabetes,text_diabetes_000
+Synthetic example: frequent urination; persistent fatigue; increased thirst; documented for practice.,diabetes,text_diabetes_001
+Practice note: frequent urination; increased thirst; unexplained weight change; documented for practice.,diabetes,text_diabetes_002
+Practice note: increased thirst; dry mouth; frequent urination; noted at review.,diabetes,text_diabetes_003
+Synthetic example: persistent fatigue; blurred vision; increased thirst; noted at review.,diabetes,text_diabetes_004
+Practice note: unexplained weight change; blurred vision; increased thirst; recorded today.,diabetes,text_diabetes_005
+Practice note: blurred vision; increased thirst; dry mouth; documented for practice.,diabetes,text_diabetes_006
+Synthetic example: increased thirst; unexplained weight change; persistent fatigue; documented for practice.,diabetes,text_diabetes_007
+Practice note: dry mouth; increased thirst; persistent fatigue; recorded today.,diabetes,text_diabetes_008
+Demo record: dry mouth; increased thirst; unexplained weight change; noted at review.,diabetes,text_diabetes_009
+Practice note: persistent fatigue; frequent urination; blurred vision; noted at review.,diabetes,text_diabetes_010
+Synthetic example: unexplained weight change; frequent urination; blurred vision; noted at review.,diabetes,text_diabetes_011
+Demo record: blurred vision; frequent urination; dry mouth; reported in fictional chart.,diabetes,text_diabetes_012
+Demo record: persistent fatigue; unexplained weight change; frequent urination; reported in fictional chart.,diabetes,text_diabetes_013
+Demo record: persistent fatigue; dry mouth; frequent urination; noted at review.,diabetes,text_diabetes_014
+Fictional record: unexplained weight change; dry mouth; frequent urination; documented for practice.,diabetes,text_diabetes_015
+Demo record: persistent fatigue; unexplained weight change; blurred vision; documented for practice.,diabetes,text_diabetes_016
+Fictional record: persistent fatigue; blurred vision; dry mouth; reported in fictional chart.,diabetes,text_diabetes_017
+Practice note: blurred vision; unexplained weight change; dry mouth; noted at review.,diabetes,text_diabetes_018
+Synthetic example: unexplained weight change; dry mouth; persistent fatigue; reported in fictional chart.,diabetes,text_diabetes_019
+Fictional record: increased thirst; persistent fatigue; blurred vision; frequent urination; reported in fictional chart.,diabetes,text_diabetes_020
+Fictional record: unexplained weight change; blurred vision; frequent urination; increased thirst; reported in fictional chart.,diabetes,text_diabetes_021
+Demo record: dry mouth; frequent urination; blurred vision; increased thirst; documented for practice.,diabetes,text_diabetes_022
+Synthetic example: persistent fatigue; unexplained weight change; increased thirst; frequent urination; recorded today.,diabetes,text_diabetes_023
+Practice note: dry mouth; persistent fatigue; frequent urination; increased thirst; recorded today.,diabetes,text_diabetes_024
+Practice note: unexplained weight change; increased thirst; frequent urination; dry mouth; recorded today.,diabetes,text_diabetes_025
+Practice note: unexplained weight change; blurred vision; increased thirst; persistent fatigue; documented for practice.,diabetes,text_diabetes_026
+Fictional record: blurred vision; dry mouth; increased thirst; persistent fatigue; recorded today.,diabetes,text_diabetes_027
+Synthetic example: blurred vision; dry mouth; increased thirst; unexplained weight change; reported in fictional chart.,diabetes,text_diabetes_028
+Fictional record: increased thirst; unexplained weight change; persistent fatigue; dry mouth; noted at review.,diabetes,text_diabetes_029
+Demo record: frequent urination; blurred vision; unexplained weight change; persistent fatigue; recorded today.,diabetes,text_diabetes_030
+Synthetic example: dry mouth; blurred vision; frequent urination; persistent fatigue; documented for practice.,diabetes,text_diabetes_031
+Synthetic example: frequent urination; dry mouth; blurred vision; unexplained weight change; noted at review.,diabetes,text_diabetes_032
+Demo record: dry mouth; persistent fatigue; unexplained weight change; frequent urination; recorded today.,diabetes,text_diabetes_033
+Practice note: blurred vision; unexplained weight change; dry mouth; persistent fatigue; documented for practice.,diabetes,text_diabetes_034
+Fictional record: blurred vision; frequent urination; increased thirst; documented for practice.,diabetes,text_diabetes_000
+Demo record: frequent urination; increased thirst; persistent fatigue; documented for practice.,diabetes,text_diabetes_001
+Fictional record: frequent urination; increased thirst; unexplained weight change; documented for practice.,diabetes,text_diabetes_002
+Practice note: increased thirst; frequent urination; dry mouth; recorded today.,diabetes,text_diabetes_003
+Demo record: increased thirst; blurred vision; persistent fatigue; noted at review.,diabetes,text_diabetes_004
+Synthetic example: increased thirst; unexplained weight change; blurred vision; noted at review.,diabetes,text_diabetes_005
+Fictional record: increased thirst; dry mouth; blurred vision; noted at review.,diabetes,text_diabetes_006
+Fictional record: increased thirst; persistent fatigue; unexplained weight change; noted at review.,diabetes,text_diabetes_007
+Demo record: dry mouth; persistent fatigue; increased thirst; documented for practice.,diabetes,text_diabetes_008
+Synthetic example: increased thirst; unexplained weight change; dry mouth; reported in fictional chart.,diabetes,text_diabetes_009
+Practice note: elevated blood pressure reading; repeated high blood pressure measurement; blood pressure monitoring; noted at review.,hypertension,text_hypertension_000
+Synthetic example: raised systolic pressure; repeated high blood pressure measurement; elevated blood pressure reading; reported in fictional chart.,hypertension,text_hypertension_001
+Fictional record: elevated blood pressure reading; repeated high blood pressure measurement; raised diastolic pressure; reported in fictional chart.,hypertension,text_hypertension_002
+Practice note: elevated blood pressure reading; repeated high blood pressure measurement; routine blood pressure check; reported in fictional chart.,hypertension,text_hypertension_003
+Synthetic example: raised systolic pressure; elevated blood pressure reading; blood pressure monitoring; noted at review.,hypertension,text_hypertension_004
+Demo record: raised diastolic pressure; elevated blood pressure reading; blood pressure monitoring; recorded today.,hypertension,text_hypertension_005
+Synthetic example: elevated blood pressure reading; blood pressure monitoring; routine blood pressure check; noted at review.,hypertension,text_hypertension_006
+Fictional record: raised systolic pressure; elevated blood pressure reading; raised diastolic pressure; noted at review.,hypertension,text_hypertension_007
+Demo record: routine blood pressure check; raised systolic pressure; elevated blood pressure reading; recorded today.,hypertension,text_hypertension_008
+Synthetic example: routine blood pressure check; raised diastolic pressure; elevated blood pressure reading; documented for practice.,hypertension,text_hypertension_009
+Fictional record: blood pressure monitoring; raised systolic pressure; repeated high blood pressure measurement; documented for practice.,hypertension,text_hypertension_010
+Synthetic example: raised diastolic pressure; blood pressure monitoring; repeated high blood pressure measurement; reported in fictional chart.,hypertension,text_hypertension_011
+Practice note: blood pressure monitoring; repeated high blood pressure measurement; routine blood pressure check; documented for practice.,hypertension,text_hypertension_012
+Fictional record: raised systolic pressure; raised diastolic pressure; repeated high blood pressure measurement; noted at review.,hypertension,text_hypertension_013
+Synthetic example: raised systolic pressure; repeated high blood pressure measurement; routine blood pressure check; noted at review.,hypertension,text_hypertension_014
+Synthetic example: routine blood pressure check; repeated high blood pressure measurement; raised diastolic pressure; recorded today.,hypertension,text_hypertension_015
+Demo record: blood pressure monitoring; raised diastolic pressure; raised systolic pressure; recorded today.,hypertension,text_hypertension_016
+Fictional record: routine blood pressure check; blood pressure monitoring; raised systolic pressure; noted at review.,hypertension,text_hypertension_017
+Fictional record: raised diastolic pressure; blood pressure monitoring; routine blood pressure check; recorded today.,hypertension,text_hypertension_018
+Demo record: routine blood pressure check; raised systolic pressure; raised diastolic pressure; reported in fictional chart.,hypertension,text_hypertension_019
+Synthetic example: elevated blood pressure reading; blood pressure monitoring; raised systolic pressure; repeated high blood pressure measurement; noted at review.,hypertension,text_hypertension_020
+Fictional record: raised diastolic pressure; elevated blood pressure reading; blood pressure monitoring; repeated high blood pressure measurement; noted at review.,hypertension,text_hypertension_021
+Practice note: blood pressure monitoring; elevated blood pressure reading; repeated high blood pressure measurement; routine blood pressure check; recorded today.,hypertension,text_hypertension_022
+Fictional record: raised systolic pressure; elevated blood pressure reading; raised diastolic pressure; repeated high blood pressure measurement; recorded today.,hypertension,text_hypertension_023
+Demo record: routine blood pressure check; repeated high blood pressure measurement; raised systolic pressure; elevated blood pressure reading; recorded today.,hypertension,text_hypertension_024
+Fictional record: repeated high blood pressure measurement; routine blood pressure check; raised diastolic pressure; elevated blood pressure reading; noted at review.,hypertension,text_hypertension_025
+Demo record: elevated blood pressure reading; raised diastolic pressure; raised systolic pressure; blood pressure monitoring; recorded today.,hypertension,text_hypertension_026
+Fictional record: routine blood pressure check; raised systolic pressure; blood pressure monitoring; elevated blood pressure reading; documented for practice.,hypertension,text_hypertension_027
+Fictional record: raised diastolic pressure; elevated blood pressure reading; routine blood pressure check; blood pressure monitoring; noted at review.,hypertension,text_hypertension_028
+Practice note: raised systolic pressure; raised diastolic pressure; elevated blood pressure reading; routine blood pressure check; documented for practice.,hypertension,text_hypertension_029
+Fictional record: raised diastolic pressure; raised systolic pressure; repeated high blood pressure measurement; blood pressure monitoring; documented for practice.,hypertension,text_hypertension_030
+Synthetic example: repeated high blood pressure measurement; routine blood pressure check; blood pressure monitoring; raised systolic pressure; documented for practice.,hypertension,text_hypertension_031
+Fictional record: raised diastolic pressure; routine blood pressure check; repeated high blood pressure measurement; blood pressure monitoring; reported in fictional chart.,hypertension,text_hypertension_032
+Fictional record: repeated high blood pressure measurement; routine blood pressure check; raised diastolic pressure; raised systolic pressure; documented for practice.,hypertension,text_hypertension_033
+Practice note: raised systolic pressure; raised diastolic pressure; blood pressure monitoring; routine blood pressure check; reported in fictional chart.,hypertension,text_hypertension_034
+Demo record: elevated blood pressure reading; repeated high blood pressure measurement; blood pressure monitoring; recorded today.,hypertension,text_hypertension_000
+Demo record: repeated high blood pressure measurement; elevated blood pressure reading; raised systolic pressure; documented for practice.,hypertension,text_hypertension_001
+Synthetic example: elevated blood pressure reading; repeated high blood pressure measurement; raised diastolic pressure; reported in fictional chart.,hypertension,text_hypertension_002
+Practice note: repeated high blood pressure measurement; elevated blood pressure reading; routine blood pressure check; documented for practice.,hypertension,text_hypertension_003
+Practice note: elevated blood pressure reading; blood pressure monitoring; raised systolic pressure; reported in fictional chart.,hypertension,text_hypertension_004
+Fictional record: raised diastolic pressure; elevated blood pressure reading; blood pressure monitoring; reported in fictional chart.,hypertension,text_hypertension_005
+Fictional record: blood pressure monitoring; routine blood pressure check; elevated blood pressure reading; recorded today.,hypertension,text_hypertension_006
+Demo record: raised diastolic pressure; elevated blood pressure reading; raised systolic pressure; documented for practice.,hypertension,text_hypertension_007
+Practice note: elevated blood pressure reading; raised systolic pressure; routine blood pressure check; noted at review.,hypertension,text_hypertension_008
+Synthetic example: raised diastolic pressure; routine blood pressure check; elevated blood pressure reading; noted at review.,hypertension,text_hypertension_009
+Fictional record: repeated high blood pressure measurement; raised systolic pressure; blood pressure monitoring; recorded today.,hypertension,text_hypertension_010
+Demo record: repeated high blood pressure measurement; raised diastolic pressure; blood pressure monitoring; reported in fictional chart.,hypertension,text_hypertension_011
+Practice note: blood pressure monitoring; repeated high blood pressure measurement; routine blood pressure check; documented for practice.,hypertension,text_hypertension_012
+Fictional record: repeated high blood pressure measurement; raised systolic pressure; raised diastolic pressure; documented for practice.,hypertension,text_hypertension_013
+Fictional record: raised systolic pressure; repeated high blood pressure measurement; routine blood pressure check; noted at review.,hypertension,text_hypertension_014
+Fictional record: repeated high blood pressure measurement; routine blood pressure check; raised diastolic pressure; reported in fictional chart.,hypertension,text_hypertension_015
+Demo record: raised diastolic pressure; raised systolic pressure; blood pressure monitoring; noted at review.,hypertension,text_hypertension_016
+Demo record: blood pressure monitoring; routine blood pressure check; raised systolic pressure; noted at review.,hypertension,text_hypertension_017
+Fictional record: routine blood pressure check; blood pressure monitoring; raised diastolic pressure; recorded today.,hypertension,text_hypertension_018
+Synthetic example: routine blood pressure check; raised systolic pressure; raised diastolic pressure; reported in fictional chart.,hypertension,text_hypertension_019
+Synthetic example: elevated blood pressure reading; blood pressure monitoring; repeated high blood pressure measurement; raised systolic pressure; recorded today.,hypertension,text_hypertension_020
+Practice note: repeated high blood pressure measurement; raised diastolic pressure; blood pressure monitoring; elevated blood pressure reading; documented for practice.,hypertension,text_hypertension_021
+Practice note: blood pressure monitoring; repeated high blood pressure measurement; elevated blood pressure reading; routine blood pressure check; documented for practice.,hypertension,text_hypertension_022
+Practice note: raised diastolic pressure; repeated high blood pressure measurement; elevated blood pressure reading; raised systolic pressure; documented for practice.,hypertension,text_hypertension_023
+Demo record: raised systolic pressure; elevated blood pressure reading; repeated high blood pressure measurement; routine blood pressure check; noted at review.,hypertension,text_hypertension_024
+Fictional record: repeated high blood pressure measurement; elevated blood pressure reading; routine blood pressure check; raised diastolic pressure; recorded today.,hypertension,text_hypertension_025
+Practice note: raised diastolic pressure; raised systolic pressure; blood pressure monitoring; elevated blood pressure reading; documented for practice.,hypertension,text_hypertension_026
+Fictional record: raised systolic pressure; blood pressure monitoring; routine blood pressure check; elevated blood pressure reading; recorded today.,hypertension,text_hypertension_027
+Demo record: routine blood pressure check; raised diastolic pressure; elevated blood pressure reading; blood pressure monitoring; recorded today.,hypertension,text_hypertension_028
+Fictional record: elevated blood pressure reading; raised diastolic pressure; routine blood pressure check; raised systolic pressure; reported in fictional chart.,hypertension,text_hypertension_029
+Synthetic example: raised systolic pressure; blood pressure monitoring; raised diastolic pressure; repeated high blood pressure measurement; noted at review.,hypertension,text_hypertension_030
+Demo record: repeated high blood pressure measurement; blood pressure monitoring; routine blood pressure check; raised systolic pressure; documented for practice.,hypertension,text_hypertension_031
+Practice note: blood pressure monitoring; repeated high blood pressure measurement; raised diastolic pressure; routine blood pressure check; reported in fictional chart.,hypertension,text_hypertension_032
+Practice note: routine blood pressure check; raised systolic pressure; repeated high blood pressure measurement; raised diastolic pressure; recorded today.,hypertension,text_hypertension_033
+Demo record: blood pressure monitoring; routine blood pressure check; raised diastolic pressure; raised systolic pressure; recorded today.,hypertension,text_hypertension_034
+Synthetic example: elevated blood pressure reading; blood pressure monitoring; repeated high blood pressure measurement; documented for practice.,hypertension,text_hypertension_000
+Practice note: elevated blood pressure reading; repeated high blood pressure measurement; raised systolic pressure; noted at review.,hypertension,text_hypertension_001
+Demo record: elevated blood pressure reading; repeated high blood pressure measurement; raised diastolic pressure; documented for practice.,hypertension,text_hypertension_002
+Practice note: elevated blood pressure reading; repeated high blood pressure measurement; routine blood pressure check; recorded today.,hypertension,text_hypertension_003
+Practice note: raised systolic pressure; blood pressure monitoring; elevated blood pressure reading; recorded today.,hypertension,text_hypertension_004
+Demo record: elevated blood pressure reading; blood pressure monitoring; raised diastolic pressure; documented for practice.,hypertension,text_hypertension_005
+Synthetic example: routine blood pressure check; blood pressure monitoring; elevated blood pressure reading; recorded today.,hypertension,text_hypertension_006
+Demo record: elevated blood pressure reading; raised systolic pressure; raised diastolic pressure; documented for practice.,hypertension,text_hypertension_007
+Synthetic example: raised systolic pressure; elevated blood pressure reading; routine blood pressure check; recorded today.,hypertension,text_hypertension_008
+Fictional record: raised diastolic pressure; routine blood pressure check; elevated blood pressure reading; recorded today.,hypertension,text_hypertension_009
+Practice note: cough after exercise; chest tightness; episodes of wheezing; reported in fictional chart.,asthma,text_asthma_000
+Practice note: chest tightness; breathlessness; episodes of wheezing; reported in fictional chart.,asthma,text_asthma_001
+Fictional record: chest tightness; episodes of wheezing; nighttime cough; recorded today.,asthma,text_asthma_002
+Fictional record: intermittent noisy breathing; chest tightness; episodes of wheezing; recorded today.,asthma,text_asthma_003
+Practice note: episodes of wheezing; cough after exercise; breathlessness; reported in fictional chart.,asthma,text_asthma_004
+Fictional record: episodes of wheezing; nighttime cough; cough after exercise; documented for practice.,asthma,text_asthma_005
+Fictional record: episodes of wheezing; cough after exercise; intermittent noisy breathing; documented for practice.,asthma,text_asthma_006
+Demo record: episodes of wheezing; breathlessness; nighttime cough; documented for practice.,asthma,text_asthma_007
+Practice note: episodes of wheezing; intermittent noisy breathing; breathlessness; noted at review.,asthma,text_asthma_008
+Synthetic example: intermittent noisy breathing; nighttime cough; episodes of wheezing; noted at review.,asthma,text_asthma_009
+Practice note: breathlessness; chest tightness; cough after exercise; noted at review.,asthma,text_asthma_010
+Demo record: chest tightness; nighttime cough; cough after exercise; noted at review.,asthma,text_asthma_011
+Practice note: cough after exercise; chest tightness; intermittent noisy breathing; documented for practice.,asthma,text_asthma_012
+Practice note: chest tightness; breathlessness; nighttime cough; noted at review.,asthma,text_asthma_013
+Synthetic example: chest tightness; intermittent noisy breathing; breathlessness; reported in fictional chart.,asthma,text_asthma_014
+Demo record: intermittent noisy breathing; chest tightness; nighttime cough; recorded today.,asthma,text_asthma_015
+Fictional record: cough after exercise; nighttime cough; breathlessness; documented for practice.,asthma,text_asthma_016
+Synthetic example: cough after exercise; breathlessness; intermittent noisy breathing; documented for practice.,asthma,text_asthma_017
+Fictional record: cough after exercise; intermittent noisy breathing; nighttime cough; documented for practice.,asthma,text_asthma_018
+Demo record: nighttime cough; intermittent noisy breathing; breathlessness; reported in fictional chart.,asthma,text_asthma_019
+Fictional record: cough after exercise; episodes of wheezing; chest tightness; breathlessness; reported in fictional chart.,asthma,text_asthma_020
+Fictional record: nighttime cough; cough after exercise; episodes of wheezing; chest tightness; noted at review.,asthma,text_asthma_021
+Fictional record: episodes of wheezing; chest tightness; intermittent noisy breathing; cough after exercise; reported in fictional chart.,asthma,text_asthma_022
+Synthetic example: breathlessness; episodes of wheezing; chest tightness; nighttime cough; recorded today.,asthma,text_asthma_023
+Fictional record: chest tightness; episodes of wheezing; breathlessness; intermittent noisy breathing; noted at review.,asthma,text_asthma_024
+Fictional record: intermittent noisy breathing; chest tightness; episodes of wheezing; nighttime cough; recorded today.,asthma,text_asthma_025
+Practice note: episodes of wheezing; nighttime cough; breathlessness; cough after exercise; documented for practice.,asthma,text_asthma_026
+Demo record: episodes of wheezing; cough after exercise; intermittent noisy breathing; breathlessness; documented for practice.,asthma,text_asthma_027
+Fictional record: nighttime cough; episodes of wheezing; cough after exercise; intermittent noisy breathing; recorded today.,asthma,text_asthma_028
+Demo record: episodes of wheezing; intermittent noisy breathing; breathlessness; nighttime cough; recorded today.,asthma,text_asthma_029
+Synthetic example: nighttime cough; cough after exercise; chest tightness; breathlessness; reported in fictional chart.,asthma,text_asthma_030
+Demo record: chest tightness; intermittent noisy breathing; breathlessness; cough after exercise; reported in fictional chart.,asthma,text_asthma_031
+Fictional record: chest tightness; intermittent noisy breathing; cough after exercise; nighttime cough; recorded today.,asthma,text_asthma_032
+Fictional record: chest tightness; intermittent noisy breathing; nighttime cough; breathlessness; recorded today.,asthma,text_asthma_033
+Demo record: cough after exercise; nighttime cough; intermittent noisy breathing; breathlessness; documented for practice.,asthma,text_asthma_034
+Demo record: cough after exercise; chest tightness; episodes of wheezing; documented for practice.,asthma,text_asthma_000
+Demo record: breathlessness; episodes of wheezing; chest tightness; reported in fictional chart.,asthma,text_asthma_001
+Synthetic example: nighttime cough; chest tightness; episodes of wheezing; documented for practice.,asthma,text_asthma_002
+Practice note: chest tightness; intermittent noisy breathing; episodes of wheezing; reported in fictional chart.,asthma,text_asthma_003
+Fictional record: episodes of wheezing; cough after exercise; breathlessness; reported in fictional chart.,asthma,text_asthma_004
+Demo record: nighttime cough; episodes of wheezing; cough after exercise; recorded today.,asthma,text_asthma_005
+Fictional record: intermittent noisy breathing; episodes of wheezing; cough after exercise; recorded today.,asthma,text_asthma_006
+Fictional record: episodes of wheezing; breathlessness; nighttime cough; noted at review.,asthma,text_asthma_007
+Demo record: episodes of wheezing; intermittent noisy breathing; breathlessness; documented for practice.,asthma,text_asthma_008
+Demo record: nighttime cough; intermittent noisy breathing; episodes of wheezing; documented for practice.,asthma,text_asthma_009
+Synthetic example: breathlessness; cough after exercise; chest tightness; noted at review.,asthma,text_asthma_010
+Practice note: nighttime cough; cough after exercise; chest tightness; noted at review.,asthma,text_asthma_011
+Demo record: intermittent noisy breathing; cough after exercise; chest tightness; noted at review.,asthma,text_asthma_012
+Synthetic example: chest tightness; nighttime cough; breathlessness; recorded today.,asthma,text_asthma_013
+Synthetic example: intermittent noisy breathing; breathlessness; chest tightness; recorded today.,asthma,text_asthma_014
+Fictional record: nighttime cough; chest tightness; intermittent noisy breathing; noted at review.,asthma,text_asthma_015
+Practice note: cough after exercise; nighttime cough; breathlessness; documented for practice.,asthma,text_asthma_016
+Practice note: intermittent noisy breathing; cough after exercise; breathlessness; recorded today.,asthma,text_asthma_017
+Demo record: nighttime cough; cough after exercise; intermittent noisy breathing; noted at review.,asthma,text_asthma_018
+Demo record: nighttime cough; intermittent noisy breathing; breathlessness; noted at review.,asthma,text_asthma_019
+Fictional record: chest tightness; episodes of wheezing; breathlessness; cough after exercise; noted at review.,asthma,text_asthma_020
+Demo record: cough after exercise; nighttime cough; chest tightness; episodes of wheezing; noted at review.,asthma,text_asthma_021
+Synthetic example: intermittent noisy breathing; cough after exercise; chest tightness; episodes of wheezing; noted at review.,asthma,text_asthma_022
+Fictional record: chest tightness; episodes of wheezing; nighttime cough; breathlessness; noted at review.,asthma,text_asthma_023
+Synthetic example: breathlessness; episodes of wheezing; intermittent noisy breathing; chest tightness; noted at review.,asthma,text_asthma_024
+Practice note: chest tightness; intermittent noisy breathing; episodes of wheezing; nighttime cough; documented for practice.,asthma,text_asthma_025
+Fictional record: cough after exercise; nighttime cough; episodes of wheezing; breathlessness; documented for practice.,asthma,text_asthma_026
+Fictional record: cough after exercise; episodes of wheezing; intermittent noisy breathing; breathlessness; reported in fictional chart.,asthma,text_asthma_027
+Synthetic example: nighttime cough; intermittent noisy breathing; cough after exercise; episodes of wheezing; reported in fictional chart.,asthma,text_asthma_028
+Synthetic example: nighttime cough; episodes of wheezing; breathlessness; intermittent noisy breathing; documented for practice.,asthma,text_asthma_029
+Practice note: chest tightness; nighttime cough; breathlessness; cough after exercise; reported in fictional chart.,asthma,text_asthma_030
+Fictional record: intermittent noisy breathing; breathlessness; cough after exercise; chest tightness; documented for practice.,asthma,text_asthma_031
+Practice note: nighttime cough; cough after exercise; chest tightness; intermittent noisy breathing; noted at review.,asthma,text_asthma_032
+Synthetic example: chest tightness; intermittent noisy breathing; breathlessness; nighttime cough; documented for practice.,asthma,text_asthma_033
+Practice note: intermittent noisy breathing; breathlessness; nighttime cough; cough after exercise; documented for practice.,asthma,text_asthma_034
+Practice note: cough after exercise; episodes of wheezing; chest tightness; noted at review.,asthma,text_asthma_000
+Practice note: chest tightness; breathlessness; episodes of wheezing; recorded today.,asthma,text_asthma_001
+Demo record: nighttime cough; episodes of wheezing; chest tightness; documented for practice.,asthma,text_asthma_002
+Demo record: episodes of wheezing; chest tightness; intermittent noisy breathing; documented for practice.,asthma,text_asthma_003
+Practice note: cough after exercise; breathlessness; episodes of wheezing; recorded today.,asthma,text_asthma_004
+Practice note: nighttime cough; cough after exercise; episodes of wheezing; noted at review.,asthma,text_asthma_005
+Demo record: intermittent noisy breathing; episodes of wheezing; cough after exercise; reported in fictional chart.,asthma,text_asthma_006
+Synthetic example: nighttime cough; breathlessness; episodes of wheezing; reported in fictional chart.,asthma,text_asthma_007
+Demo record: episodes of wheezing; intermittent noisy breathing; breathlessness; reported in fictional chart.,asthma,text_asthma_008
+Synthetic example: nighttime cough; intermittent noisy breathing; episodes of wheezing; reported in fictional chart.,asthma,text_asthma_009
+Fictional record: one-sided headache; sensitivity to bright light; throbbing head pain; noted at review.,migraine,text_migraine_000
+Practice note: one-sided headache; sensitivity to bright light; nausea with headache; reported in fictional chart.,migraine,text_migraine_001
+Demo record: sensitivity to sound; sensitivity to bright light; one-sided headache; documented for practice.,migraine,text_migraine_002
+Fictional record: visual disturbances; sensitivity to bright light; one-sided headache; recorded today.,migraine,text_migraine_003
+Practice note: throbbing head pain; one-sided headache; nausea with headache; reported in fictional chart.,migraine,text_migraine_004
+Practice note: one-sided headache; throbbing head pain; sensitivity to sound; noted at review.,migraine,text_migraine_005
+Practice note: visual disturbances; throbbing head pain; one-sided headache; recorded today.,migraine,text_migraine_006
+Fictional record: one-sided headache; nausea with headache; sensitivity to sound; noted at review.,migraine,text_migraine_007
+Demo record: nausea with headache; visual disturbances; one-sided headache; noted at review.,migraine,text_migraine_008
+Demo record: one-sided headache; visual disturbances; sensitivity to sound; noted at review.,migraine,text_migraine_009
+Practice note: nausea with headache; sensitivity to bright light; throbbing head pain; recorded today.,migraine,text_migraine_010
+Synthetic example: throbbing head pain; sensitivity to sound; sensitivity to bright light; noted at review.,migraine,text_migraine_011
+Fictional record: throbbing head pain; sensitivity to bright light; visual disturbances; reported in fictional chart.,migraine,text_migraine_012
+Synthetic example: sensitivity to bright light; nausea with headache; sensitivity to sound; reported in fictional chart.,migraine,text_migraine_013
+Synthetic example: nausea with headache; visual disturbances; sensitivity to bright light; reported in fictional chart.,migraine,text_migraine_014
+Fictional record: sensitivity to bright light; visual disturbances; sensitivity to sound; reported in fictional chart.,migraine,text_migraine_015
+Demo record: nausea with headache; sensitivity to sound; throbbing head pain; reported in fictional chart.,migraine,text_migraine_016
+Demo record: throbbing head pain; visual disturbances; nausea with headache; reported in fictional chart.,migraine,text_migraine_017
+Fictional record: sensitivity to sound; throbbing head pain; visual disturbances; noted at review.,migraine,text_migraine_018
+Practice note: visual disturbances; sensitivity to sound; nausea with headache; recorded today.,migraine,text_migraine_019
+Synthetic example: sensitivity to bright light; one-sided headache; nausea with headache; throbbing head pain; documented for practice.,migraine,text_migraine_020
+Demo record: throbbing head pain; sensitivity to bright light; one-sided headache; sensitivity to sound; documented for practice.,migraine,text_migraine_021
+Demo record: one-sided headache; sensitivity to bright light; visual disturbances; throbbing head pain; reported in fictional chart.,migraine,text_migraine_022
+Fictional record: sensitivity to bright light; nausea with headache; sensitivity to sound; one-sided headache; documented for practice.,migraine,text_migraine_023
+Synthetic example: nausea with headache; one-sided headache; sensitivity to bright light; visual disturbances; reported in fictional chart.,migraine,text_migraine_024
+Fictional record: one-sided headache; sensitivity to sound; visual disturbances; sensitivity to bright light; reported in fictional chart.,migraine,text_migraine_025
+Synthetic example: nausea with headache; throbbing head pain; sensitivity to sound; one-sided headache; reported in fictional chart.,migraine,text_migraine_026
+Synthetic example: visual disturbances; one-sided headache; nausea with headache; throbbing head pain; noted at review.,migraine,text_migraine_027
+Demo record: one-sided headache; throbbing head pain; visual disturbances; sensitivity to sound; documented for practice.,migraine,text_migraine_028
+Synthetic example: visual disturbances; one-sided headache; sensitivity to sound; nausea with headache; recorded today.,migraine,text_migraine_029
+Demo record: throbbing head pain; sensitivity to bright light; sensitivity to sound; nausea with headache; documented for practice.,migraine,text_migraine_030
+Practice note: sensitivity to bright light; throbbing head pain; nausea with headache; visual disturbances; noted at review.,migraine,text_migraine_031
+Synthetic example: sensitivity to sound; throbbing head pain; sensitivity to bright light; visual disturbances; reported in fictional chart.,migraine,text_migraine_032
+Fictional record: visual disturbances; sensitivity to bright light; sensitivity to sound; nausea with headache; documented for practice.,migraine,text_migraine_033
+Practice note: visual disturbances; sensitivity to sound; throbbing head pain; nausea with headache; noted at review.,migraine,text_migraine_034
+Synthetic example: throbbing head pain; one-sided headache; sensitivity to bright light; noted at review.,migraine,text_migraine_000
+Synthetic example: sensitivity to bright light; nausea with headache; one-sided headache; documented for practice.,migraine,text_migraine_001
+Demo record: one-sided headache; sensitivity to bright light; sensitivity to sound; documented for practice.,migraine,text_migraine_002
+Practice note: one-sided headache; visual disturbances; sensitivity to bright light; reported in fictional chart.,migraine,text_migraine_003
+Demo record: throbbing head pain; one-sided headache; nausea with headache; reported in fictional chart.,migraine,text_migraine_004
+Fictional record: one-sided headache; sensitivity to sound; throbbing head pain; noted at review.,migraine,text_migraine_005
+Practice note: throbbing head pain; one-sided headache; visual disturbances; recorded today.,migraine,text_migraine_006
+Practice note: sensitivity to sound; nausea with headache; one-sided headache; recorded today.,migraine,text_migraine_007
+Fictional record: one-sided headache; nausea with headache; visual disturbances; noted at review.,migraine,text_migraine_008
+Synthetic example: one-sided headache; sensitivity to sound; visual disturbances; documented for practice.,migraine,text_migraine_009
+Fictional record: nausea with headache; throbbing head pain; sensitivity to bright light; recorded today.,migraine,text_migraine_010
+Fictional record: throbbing head pain; sensitivity to bright light; sensitivity to sound; recorded today.,migraine,text_migraine_011
+Synthetic example: sensitivity to bright light; throbbing head pain; visual disturbances; reported in fictional chart.,migraine,text_migraine_012
+Demo record: sensitivity to sound; nausea with headache; sensitivity to bright light; documented for practice.,migraine,text_migraine_013
+Practice note: visual disturbances; nausea with headache; sensitivity to bright light; reported in fictional chart.,migraine,text_migraine_014
+Synthetic example: visual disturbances; sensitivity to bright light; sensitivity to sound; documented for practice.,migraine,text_migraine_015
+Fictional record: nausea with headache; throbbing head pain; sensitivity to sound; recorded today.,migraine,text_migraine_016
+Synthetic example: visual disturbances; throbbing head pain; nausea with headache; reported in fictional chart.,migraine,text_migraine_017
+Fictional record: throbbing head pain; sensitivity to sound; visual disturbances; noted at review.,migraine,text_migraine_018
+Practice note: visual disturbances; sensitivity to sound; nausea with headache; documented for practice.,migraine,text_migraine_019
+Demo record: one-sided headache; throbbing head pain; nausea with headache; sensitivity to bright light; noted at review.,migraine,text_migraine_020
+Practice note: one-sided headache; sensitivity to sound; throbbing head pain; sensitivity to bright light; recorded today.,migraine,text_migraine_021
+Synthetic example: sensitivity to bright light; one-sided headache; throbbing head pain; visual disturbances; recorded today.,migraine,text_migraine_022
+Practice note: one-sided headache; sensitivity to sound; nausea with headache; sensitivity to bright light; documented for practice.,migraine,text_migraine_023
+Demo record: nausea with headache; one-sided headache; sensitivity to bright light; visual disturbances; noted at review.,migraine,text_migraine_024
+Synthetic example: sensitivity to sound; visual disturbances; sensitivity to bright light; one-sided headache; reported in fictional chart.,migraine,text_migraine_025
+Synthetic example: nausea with headache; throbbing head pain; sensitivity to sound; one-sided headache; reported in fictional chart.,migraine,text_migraine_026
+Demo record: visual disturbances; one-sided headache; nausea with headache; throbbing head pain; documented for practice.,migraine,text_migraine_027
+Practice note: visual disturbances; one-sided headache; throbbing head pain; sensitivity to sound; recorded today.,migraine,text_migraine_028
+Fictional record: sensitivity to sound; nausea with headache; visual disturbances; one-sided headache; noted at review.,migraine,text_migraine_029
+Fictional record: throbbing head pain; sensitivity to sound; nausea with headache; sensitivity to bright light; documented for practice.,migraine,text_migraine_030
+Fictional record: throbbing head pain; nausea with headache; visual disturbances; sensitivity to bright light; documented for practice.,migraine,text_migraine_031
+Synthetic example: visual disturbances; throbbing head pain; sensitivity to sound; sensitivity to bright light; noted at review.,migraine,text_migraine_032
+Synthetic example: sensitivity to bright light; visual disturbances; nausea with headache; sensitivity to sound; recorded today.,migraine,text_migraine_033
+Practice note: sensitivity to sound; throbbing head pain; nausea with headache; visual disturbances; documented for practice.,migraine,text_migraine_034
+Fictional record: sensitivity to bright light; throbbing head pain; one-sided headache; reported in fictional chart.,migraine,text_migraine_000
+Fictional record: one-sided headache; nausea with headache; sensitivity to bright light; reported in fictional chart.,migraine,text_migraine_001
+Synthetic example: sensitivity to bright light; sensitivity to sound; one-sided headache; noted at review.,migraine,text_migraine_002
+Demo record: visual disturbances; one-sided headache; sensitivity to bright light; recorded today.,migraine,text_migraine_003
+Practice note: throbbing head pain; one-sided headache; nausea with headache; reported in fictional chart.,migraine,text_migraine_004
+Synthetic example: one-sided headache; throbbing head pain; sensitivity to sound; recorded today.,migraine,text_migraine_005
+Demo record: throbbing head pain; one-sided headache; visual disturbances; noted at review.,migraine,text_migraine_006
+Synthetic example: nausea with headache; one-sided headache; sensitivity to sound; reported in fictional chart.,migraine,text_migraine_007
+Synthetic example: one-sided headache; visual disturbances; nausea with headache; noted at review.,migraine,text_migraine_008
+Synthetic example: sensitivity to sound; visual disturbances; one-sided headache; noted at review.,migraine,text_migraine_009
+Practice note: pale appearance; low energy; reduced exercise tolerance; documented for practice.,anemia,text_anemia_000
+Demo record: lightheadedness; low energy; pale appearance; noted at review.,anemia,text_anemia_001
+Synthetic example: pale appearance; low hemoglobin finding; low energy; noted at review.,anemia,text_anemia_002
+Fictional record: low energy; tiredness on exertion; pale appearance; documented for practice.,anemia,text_anemia_003
+Synthetic example: reduced exercise tolerance; low energy; lightheadedness; reported in fictional chart.,anemia,text_anemia_004
+Practice note: low hemoglobin finding; reduced exercise tolerance; low energy; reported in fictional chart.,anemia,text_anemia_005
+Practice note: tiredness on exertion; low energy; reduced exercise tolerance; noted at review.,anemia,text_anemia_006
+Practice note: lightheadedness; low energy; low hemoglobin finding; noted at review.,anemia,text_anemia_007
+Fictional record: tiredness on exertion; lightheadedness; low energy; documented for practice.,anemia,text_anemia_008
+Synthetic example: low hemoglobin finding; low energy; tiredness on exertion; reported in fictional chart.,anemia,text_anemia_009
+Fictional record: lightheadedness; pale appearance; reduced exercise tolerance; noted at review.,anemia,text_anemia_010
+Synthetic example: pale appearance; reduced exercise tolerance; low hemoglobin finding; reported in fictional chart.,anemia,text_anemia_011
+Fictional record: pale appearance; reduced exercise tolerance; tiredness on exertion; reported in fictional chart.,anemia,text_anemia_012
+Practice note: pale appearance; low hemoglobin finding; lightheadedness; recorded today.,anemia,text_anemia_013
+Demo record: lightheadedness; tiredness on exertion; pale appearance; recorded today.,anemia,text_anemia_014
+Synthetic example: tiredness on exertion; low hemoglobin finding; pale appearance; recorded today.,anemia,text_anemia_015
+Fictional record: low hemoglobin finding; lightheadedness; reduced exercise tolerance; documented for practice.,anemia,text_anemia_016
+Demo record: lightheadedness; reduced exercise tolerance; tiredness on exertion; noted at review.,anemia,text_anemia_017
+Fictional record: tiredness on exertion; reduced exercise tolerance; low hemoglobin finding; documented for practice.,anemia,text_anemia_018
+Practice note: lightheadedness; low hemoglobin finding; tiredness on exertion; reported in fictional chart.,anemia,text_anemia_019
+Fictional record: low energy; reduced exercise tolerance; lightheadedness; pale appearance; recorded today.,anemia,text_anemia_020
+Practice note: pale appearance; low hemoglobin finding; low energy; reduced exercise tolerance; recorded today.,anemia,text_anemia_021
+Synthetic example: pale appearance; low energy; tiredness on exertion; reduced exercise tolerance; reported in fictional chart.,anemia,text_anemia_022
+Demo record: low energy; lightheadedness; pale appearance; low hemoglobin finding; documented for practice.,anemia,text_anemia_023
+Fictional record: pale appearance; tiredness on exertion; low energy; lightheadedness; documented for practice.,anemia,text_anemia_024
+Synthetic example: pale appearance; low hemoglobin finding; tiredness on exertion; low energy; documented for practice.,anemia,text_anemia_025
+Demo record: low hemoglobin finding; reduced exercise tolerance; low energy; lightheadedness; reported in fictional chart.,anemia,text_anemia_026
+Fictional record: reduced exercise tolerance; low energy; lightheadedness; tiredness on exertion; noted at review.,anemia,text_anemia_027
+Fictional record: low energy; reduced exercise tolerance; low hemoglobin finding; tiredness on exertion; reported in fictional chart.,anemia,text_anemia_028
+Synthetic example: low energy; tiredness on exertion; low hemoglobin finding; lightheadedness; reported in fictional chart.,anemia,text_anemia_029
+Synthetic example: lightheadedness; reduced exercise tolerance; pale appearance; low hemoglobin finding; documented for practice.,anemia,text_anemia_030
+Practice note: tiredness on exertion; reduced exercise tolerance; lightheadedness; pale appearance; reported in fictional chart.,anemia,text_anemia_031
+Fictional record: low hemoglobin finding; reduced exercise tolerance; pale appearance; tiredness on exertion; noted at review.,anemia,text_anemia_032
+Fictional record: pale appearance; lightheadedness; tiredness on exertion; low hemoglobin finding; noted at review.,anemia,text_anemia_033
+Demo record: tiredness on exertion; low hemoglobin finding; reduced exercise tolerance; lightheadedness; reported in fictional chart.,anemia,text_anemia_034
+Synthetic example: pale appearance; low energy; reduced exercise tolerance; recorded today.,anemia,text_anemia_000
+Synthetic example: pale appearance; lightheadedness; low energy; reported in fictional chart.,anemia,text_anemia_001
+Fictional record: pale appearance; low energy; low hemoglobin finding; documented for practice.,anemia,text_anemia_002
+Fictional record: low energy; tiredness on exertion; pale appearance; reported in fictional chart.,anemia,text_anemia_003
+Demo record: reduced exercise tolerance; low energy; lightheadedness; recorded today.,anemia,text_anemia_004
+Fictional record: reduced exercise tolerance; low hemoglobin finding; low energy; reported in fictional chart.,anemia,text_anemia_005
+Synthetic example: reduced exercise tolerance; tiredness on exertion; low energy; noted at review.,anemia,text_anemia_006
+Synthetic example: low hemoglobin finding; low energy; lightheadedness; reported in fictional chart.,anemia,text_anemia_007
+Fictional record: tiredness on exertion; lightheadedness; low energy; recorded today.,anemia,text_anemia_008
+Practice note: low energy; low hemoglobin finding; tiredness on exertion; reported in fictional chart.,anemia,text_anemia_009
+Demo record: pale appearance; lightheadedness; reduced exercise tolerance; documented for practice.,anemia,text_anemia_010
+Fictional record: pale appearance; reduced exercise tolerance; low hemoglobin finding; documented for practice.,anemia,text_anemia_011
+Synthetic example: pale appearance; reduced exercise tolerance; tiredness on exertion; documented for practice.,anemia,text_anemia_012
+Demo record: pale appearance; low hemoglobin finding; lightheadedness; documented for practice.,anemia,text_anemia_013
+Demo record: pale appearance; lightheadedness; tiredness on exertion; noted at review.,anemia,text_anemia_014
+Synthetic example: low hemoglobin finding; pale appearance; tiredness on exertion; documented for practice.,anemia,text_anemia_015
+Practice note: lightheadedness; reduced exercise tolerance; low hemoglobin finding; reported in fictional chart.,anemia,text_anemia_016
+Practice note: reduced exercise tolerance; tiredness on exertion; lightheadedness; documented for practice.,anemia,text_anemia_017
+Fictional record: reduced exercise tolerance; tiredness on exertion; low hemoglobin finding; noted at review.,anemia,text_anemia_018
+Fictional record: lightheadedness; low hemoglobin finding; tiredness on exertion; reported in fictional chart.,anemia,text_anemia_019
+Fictional record: lightheadedness; low energy; pale appearance; reduced exercise tolerance; recorded today.,anemia,text_anemia_020
+Synthetic example: low hemoglobin finding; pale appearance; low energy; reduced exercise tolerance; recorded today.,anemia,text_anemia_021
+Synthetic example: low energy; reduced exercise tolerance; tiredness on exertion; pale appearance; documented for practice.,anemia,text_anemia_022
+Fictional record: low hemoglobin finding; lightheadedness; low energy; pale appearance; noted at review.,anemia,text_anemia_023
+Demo record: low energy; pale appearance; lightheadedness; tiredness on exertion; noted at review.,anemia,text_anemia_024
+Demo record: tiredness on exertion; low hemoglobin finding; low energy; pale appearance; recorded today.,anemia,text_anemia_025
+Fictional record: lightheadedness; low hemoglobin finding; reduced exercise tolerance; low energy; noted at review.,anemia,text_anemia_026
+Practice note: tiredness on exertion; low energy; lightheadedness; reduced exercise tolerance; noted at review.,anemia,text_anemia_027
+Synthetic example: reduced exercise tolerance; tiredness on exertion; low hemoglobin finding; low energy; recorded today.,anemia,text_anemia_028
+Synthetic example: tiredness on exertion; low energy; lightheadedness; low hemoglobin finding; noted at review.,anemia,text_anemia_029
+Fictional record: pale appearance; reduced exercise tolerance; low hemoglobin finding; lightheadedness; reported in fictional chart.,anemia,text_anemia_030
+Synthetic example: lightheadedness; tiredness on exertion; pale appearance; reduced exercise tolerance; noted at review.,anemia,text_anemia_031
+Demo record: reduced exercise tolerance; tiredness on exertion; pale appearance; low hemoglobin finding; noted at review.,anemia,text_anemia_032
+Practice note: low hemoglobin finding; tiredness on exertion; pale appearance; lightheadedness; documented for practice.,anemia,text_anemia_033
+Fictional record: low hemoglobin finding; tiredness on exertion; lightheadedness; reduced exercise tolerance; reported in fictional chart.,anemia,text_anemia_034
+Practice note: pale appearance; low energy; reduced exercise tolerance; reported in fictional chart.,anemia,text_anemia_000
+Demo record: low energy; pale appearance; lightheadedness; recorded today.,anemia,text_anemia_001
+Practice note: low hemoglobin finding; low energy; pale appearance; documented for practice.,anemia,text_anemia_002
+Demo record: pale appearance; low energy; tiredness on exertion; reported in fictional chart.,anemia,text_anemia_003
+Practice note: reduced exercise tolerance; lightheadedness; low energy; reported in fictional chart.,anemia,text_anemia_004
+Synthetic example: low energy; reduced exercise tolerance; low hemoglobin finding; documented for practice.,anemia,text_anemia_005
+Demo record: reduced exercise tolerance; low energy; tiredness on exertion; reported in fictional chart.,anemia,text_anemia_006
+Demo record: low hemoglobin finding; low energy; lightheadedness; documented for practice.,anemia,text_anemia_007
+Demo record: lightheadedness; tiredness on exertion; low energy; documented for practice.,anemia,text_anemia_008
+Synthetic example: low hemoglobin finding; tiredness on exertion; low energy; recorded today.,anemia,text_anemia_009

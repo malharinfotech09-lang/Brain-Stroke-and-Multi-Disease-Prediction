@@ -1,0 +1,21 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Multidisease Lab{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'diagnosis/style.css' %}">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="{% url 'dashboard' %}"><span class="brand-mark">M</span> Multidisease<span class="brand-accent">Lab</span></a>
+  {% if user.is_authenticated %}
+  <div class="nav"><span>{{ user.username }}</span><form method="post" action="{% url 'logout' %}">{% csrf_token %}<button class="button ghost" type="submit">Sign out</button></form></div>
+  {% else %}<a href="{% url 'login' %}">Sign in</a>{% endif %}
+</header>
+<main>{% block content %}{% endblock %}</main>
+<footer>Academic prototype · No clinical diagnosis or patient-care decisions</footer>
+<script src="{% static 'diagnosis/app.js' %}" defer></script>
+</body>
+</html>

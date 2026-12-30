@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Interactive educational AI workbench for brain image preprocessing and disease text classification.">
+  <meta name="theme-color" content="#091321">
+  <title>Multidisease Lab — AI Diagnostic Research Demo</title>
+  <link rel="icon" href="assets/hemorrhagic_stroke.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model-data.js"></script>
+  <script defer src="samples.js"></script>
+  <script defer src="models.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="top-inner">
+      <a class="brand" href="#top"><span class="brand-symbol"><span></span><span></span><span></span><span></span></span><span>Multidisease<span class="accent">Lab</span><small>AI RESEARCH WORKBENCH</small></span></a>
+      <nav aria-label="Primary"><a href="#workbench" data-open-module="brain">Brain Stroke</a><a href="#workbench" data-open-module="multi">Multi-Disease</a><a href="#methodology">Methodology</a></nav>
+      <button id="demo-top" class="button compact">Run active demo</button>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker"><span class="indicator"></span> Interactive AI prototype</p>
+        <h1>From image <span>to insight.</span></h1>
+        <p class="intro">Explore brain image preprocessing, CNN stroke-pattern prediction with explainable AI and text classification in one interactive research workspace.</p>
+        <div class="hero-actions"><button id="demo-hero" class="button primary">Try Brain Stroke demo</button><button id="demo-multi" class="button outline">Try Multi-Disease demo</button></div>
+        <p class="privacy"><span class="tiny-dot"></span> Runs entirely in your browser · No scan uploads to a server</p>
+      </div>
+      <div class="hero-visual" aria-label="Synthetic scan preview showing image to binary processing">
+        <div class="hero-frame">
+          <div class="frame-top"><span><i></i> SYNTHETIC SCAN</span><span>256 × 256</span></div>
+          <div class="scan-window">
+            <div class="scan-grid"></div><img src="assets/hemorrhagic_stroke.png" alt="Synthetic brain-like grayscale scan"><div class="scan-line"></div><div class="scan-corner tl"></div><div class="scan-corner tr"></div><div class="scan-corner bl"></div><div class="scan-corner br"></div>
+            <div class="scan-label"><span></span> Illustrative input</div>
+          </div>
+          <div class="frame-bottom"><div><span>MODEL</span><strong>CNN / XAI</strong></div><div><span>PIPELINE</span><strong>4 stages</strong></div><div><span>MODE</span><strong>Local demo</strong></div></div>
+        </div>
+        <div class="halo"></div>
+      </div>
+    </section>
+    <section class="workbench" id="workbench">
+      <div class="section-heading"><div><p class="kicker">WORKBENCH</p><h2>Choose an AI module</h2><p>Two dedicated workspaces with independent predictions and explanations.</p></div><div class="local-pill"><span class="indicator"></span> Browser inference ready</div></div>
+      <div class="notice"><strong>Educational demonstration.</strong> The models were trained on synthetic data. Scores and highlighted regions are not diagnoses or validated lesion locations. Do not use patient-identifying information.</div>
+      <div class="module-tabs" role="tablist" aria-label="Analysis compartments">
+        <button type="button" class="module-tab active" id="brain-tab" role="tab" aria-selected="true" aria-controls="brain-panel" data-module="brain"><span class="module-icon">IMG</span><span class="tab-copy"><strong>Brain Stroke</strong><small>Image upload · CNN · Yes / No · XAI</small></span><span class="tab-state" aria-hidden="true"></span></button>
+        <button type="button" class="module-tab" id="multi-tab" role="tab" aria-selected="false" aria-controls="multi-panel" tabindex="-1" data-module="multi"><span class="module-icon text-icon">NLP</span><span class="tab-copy"><strong>Multi-Disease</strong><small>Text input · Random Forest · XAI</small></span><span class="tab-state" aria-hidden="true"></span></button>
+      </div>
+      <section class="module-panel" id="brain-panel" role="tabpanel" aria-labelledby="brain-tab">
+        <div class="module-section-head"><div><h2>Brain Stroke</h2><p>Process a practice scan, compare stroke and normal patterns, and see model evidence.</p></div></div>
+      <div class="work-layout">
+        <aside class="panel input-panel" aria-label="Input controls">
+          <div class="panel-head"><span class="module-icon">IMG</span><div><h3>Brain image</h3><p>PNG / JPEG · max 8 MB</p></div></div>
+          <label class="drop-zone" id="drop-zone" for="scan-upload">
+            <input class="visually-hidden" type="file" id="scan-upload" accept="image/png,image/jpeg,.png,.jpg,.jpeg">
+            <span class="upload-icon" aria-hidden="true">＋</span><strong id="file-title">Drop an image here</strong><span id="file-subtitle">or click to browse files</span>
+          </label>
+          <div class="divider-label"><span></span> or choose a synthetic scan <span></span></div>
+          <div class="sample-grid" role="group" aria-label="Synthetic scan examples">
+            <button class="sample active" data-sample="hemorrhagic_stroke"><img src="assets/hemorrhagic_stroke.png" alt=""><span>Bright</span></button>
+            <button class="sample" data-sample="ischemic_stroke"><img src="assets/ischemic_stroke.png" alt=""><span>Dark</span></button>
+            <button class="sample" data-sample="normal_brain"><img src="assets/normal_brain.png" alt=""><span>Normal</span></button>
+          </div>
+          <div class="control"><div class="label-row"><label for="threshold">Binary threshold</label><output id="threshold-value" for="threshold">127</output></div><input id="threshold" type="range" min="0" max="255" value="127"><div class="range-labels"><span>0</span><span>255</span></div></div>
+          <label class="toggle-row"><input id="allow-cnn" type="checkbox" checked><span class="switch"></span><span>Run synthetic CNN &amp; XAI prediction<small>Enabled for practice uploads; uncheck for preprocessing only. Not for diagnosis.</small></span></label>
+          <button class="button primary wide" id="analyze-image">Process image <span aria-hidden="true">▶</span></button>
+          <div id="image-error" class="error" role="alert" hidden></div>
+        </aside>
+        <section class="panel results-panel" aria-labelledby="results-title">
+          <div class="panel-head result-header"><div><h3 id="results-title">Image-processing pipeline</h3><p id="pipeline-status" role="status" aria-live="polite">Ready · select Process image or Try Brain Stroke demo.</p></div><button class="button compact ghost" id="download-output" disabled>Save outputs</button></div>
+          <section class="stroke-verdict" id="stroke-decision" data-state="idle" aria-live="polite">
+            <div><p class="kicker">DEMO MODEL PREDICTION</p><h3>Brain stroke pattern?</h3><p id="stroke-summary">Process an image to display the CNN's yes/no leaning and uncertainty.</p></div>
+            <div class="verdict-box"><strong id="stroke-answer">—</strong><span id="stroke-certainty">Awaiting image</span></div>
+          </section>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" aria-label="Completed image processing stages"><span id="progress-fill"></span></div>
+          <div class="stages" id="stages">
+            <article class="stage" data-step="0"><div class="stage-head"><span class="step-index">01</span><span class="step-status">Waiting</span></div><div class="canvas-wrap"><canvas id="original" width="256" height="256" aria-label="Original resized image"></canvas><div class="placeholder">Original input</div></div><h4>Original image</h4><p>Aspect-preserving resize</p></article>
+            <article class="stage" data-step="1"><div class="stage-head"><span class="step-index">02</span><span class="step-status">Waiting</span></div><div class="canvas-wrap"><canvas id="gray" width="256" height="256" aria-label="Grayscale image"></canvas><div class="placeholder">Grayscale</div></div><h4>Grayscale</h4><p>RGB → pixel intensity</p></article>
+            <article class="stage" data-step="2"><div class="stage-head"><span class="step-index">03</span><span class="step-status">Waiting</span></div><div class="canvas-wrap"><canvas id="binary" width="256" height="256" aria-label="Binary image"></canvas><div class="placeholder">Binary mask</div></div><h4>Binary image</h4><p id="binary-caption">Blur + threshold 127</p></article>
+            <article class="stage overlay-stage" data-step="3"><div class="stage-head"><span class="step-index">04</span><span class="step-status">Waiting</span></div><div class="canvas-wrap"><canvas id="overlay" width="256" height="256" aria-label="Illustrative affected-region visualization"></canvas><div class="placeholder">Region overlay</div></div><h4>Affected-region view</h4><p id="overlay-caption">Illustrative highlight</p></article>
+          </div>
+          <div id="overlay-note" class="result-note">The fourth panel displays Grad-CAM attention for the model’s stroke-vs-normal decision, or a threshold-pixel overlay when inference is off. Neither is lesion segmentation.</div>
+          <section id="xai-result" class="xai-card" aria-labelledby="xai-heading" hidden>
+            <div class="xai-heading"><div><p class="kicker">EXPLAINABLE AI · STROKE VS NORMAL</p><h3 id="xai-heading">Why did the model predict this?</h3></div><span id="xai-badge" class="xai-badge"></span></div>
+            <div class="xai-decision"><div><h4 id="xai-verdict"></h4><p id="xai-reason"></p></div><div class="xai-score-pair"><div><span>Stroke-pattern score</span><strong id="xai-stroke">—</strong></div><div><span>Normal-pattern score</span><strong id="xai-normal">—</strong></div></div></div>
+            <div id="xai-evidence" class="xai-evidence">
+              <div><h4>Grad-CAM attention</h4><p id="xai-region"></p><p id="xai-intensity" class="subtle"></p></div>
+              <div><h4>Occlusion sensitivity test</h4><div class="occlusion-values"><div><span>Original score</span><strong id="xai-before">—</strong></div><span class="occlusion-arrow" aria-hidden="true">→</span><div><span>Patch hidden</span><strong id="xai-after">—</strong></div></div><p id="xai-occlusion"></p></div>
+            </div>
+            <p id="xai-noheat" class="result-note" hidden>No positive Grad-CAM activation was found for the selected group. The region test is unavailable; the model score alone does not provide a spatial explanation.</p>
+            <p class="xai-caution">This is a calculation-based explanation of a synthetic-data model. “Stroke-pattern” means a model output, not proof of stroke. The 65% demo threshold is illustrative, not clinically validated. The dashed box is a perturbation patch, not a lesion boundary.</p>
+          </section>
+          <div id="cnn-result" class="model-result" hidden>
+            <div class="model-summary"><p class="kicker">CNN CLASS SCORES</p><h3 id="cnn-top"></h3><p id="cnn-score"></p><span>Illustrative synthetic-model score, not clinical probability.</span></div>
+            <div id="cnn-bars" class="bars"></div>
+          </div>
+        </section>
+      </div>
+      </section>
+      <section class="module-panel" id="multi-panel" role="tabpanel" aria-labelledby="multi-tab" hidden>
+        <div class="module-section-head"><div><h2>Multi-Disease</h2><p>Enter a fictional practice note, classify it, and inspect the features that influence the model.</p></div></div>
+      <div class="text-grid">
+        <section class="panel text-panel">
+          <div class="panel-head"><span class="module-icon text-icon">NLP</span><div><h3>Practice text input</h3><p>TF-IDF → Random Forest</p></div></div>
+          <label for="text-sample">Fictional note example</label>
+          <select id="text-sample"><option value="">Select a practice note</option><option value="asthma">Asthma example</option><option value="diabetes">Diabetes example</option><option value="hypertension">Hypertension example</option><option value="migraine">Migraine example</option><option value="anemia">Anemia example</option></select>
+          <label for="note">Practice note</label><textarea id="note" rows="5" maxlength="3000" placeholder="Enter fictional or de-identified practice text…"></textarea>
+          <div class="text-actions"><label class="file-text">Upload TXT<input type="file" id="text-upload" accept=".txt,text/plain"></label><span id="char-count">0 / 3000</span></div>
+          <button id="analyze-text" class="button primary wide">Classify text <span aria-hidden="true">▶</span></button>
+          <div id="text-error" class="error" role="alert" hidden></div>
+        </section>
+        <section class="panel text-output">
+          <div class="panel-head"><div><h3>Text classification</h3><p>Independent category scoring</p></div><span class="model-badge">150 trees</span></div>
+          <div id="text-empty" class="empty-state"><div class="feature-visual" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><strong>Waiting for a practice note</strong><p>Choose an example to see extracted text features and the model's category scores.</p></div>
+          <div id="text-result" hidden><div class="model-result text-model"><div class="model-summary"><p class="kicker">RANDOM FOREST OUTPUT</p><h3 id="text-top"></h3><p id="text-score"></p><span id="text-features"></span></div><div id="text-bars" class="bars"></div></div><section class="xai-card text-xai" aria-labelledby="text-xai-heading"><div class="xai-heading"><div><p class="kicker">EXPLAINABLE AI · TEXT FEATURE REMOVAL</p><h3 id="text-xai-heading">Why this disease prediction?</h3></div><span class="xai-badge">Model evidence</span></div><p id="text-xai-summary"></p><div id="text-xai-features" class="term-evidence"></div><p class="xai-caution">Each test removes one recognized TF-IDF word or phrase feature, then reruns the actual Random Forest. Score drops show this model's sensitivity, not proof of a medical condition. Even ordinary words can influence a synthetic model; this exposes possible training shortcuts.</p></section><p class="result-note">The categories are fictional training labels. The system returns one class; it is not a multi-label clinical diagnosis.</p></div>
+        </section>
+      </div>
+      </section>
+    </section>
+    <section id="methodology" class="method-section">
+      <div class="section-heading"><div><p class="kicker">METHODOLOGY</p><h2>How the pipeline works</h2><p>Two independent models, one demonstration interface.</p></div></div>
+      <div class="method-layout"><div class="method-card"><h3>Image-based pipeline</h3><div class="flow"><span>Upload</span><span>Grayscale</span><span>Blur</span><span>Threshold</span><span>Display</span></div><p>Normalized grayscale also passes through three convolutional layers, pooling and dense layers. Grad-CAM targets the winning stroke-vs-normal group. The occlusion test then hides its strongest contiguous patch and compares the actual model score before and after.</p></div>
+      <div class="method-card"><h3>Text-based pipeline</h3><div class="flow text-flow"><span>Practice note</span><span>Tokenize</span><span>TF-IDF</span><span>Forest</span><span>Scores</span></div><p>Unigram and bigram TF-IDF features feed the original 150-tree Random Forest. Removing each recognized feature and rerunning the model reveals which terms support its selected category.</p></div></div>
+    </section>
+    <section id="evaluation" class="evaluation">
+      <div class="section-heading"><div><p class="kicker">EVALUATION</p><h2>Original demo training results</h2><p>Measured on held-out groups of synthetic examples, not medical patients.</p></div></div>
+      <div class="stats"><div><span>CNN test accuracy</span><strong>75<span>%</span></strong><p>48 held-out image samples</p></div><div><span>Random Forest test accuracy</span><strong>100<span>%</span></strong><p>79 held-out fictional notes</p></div><div><span>Training data</span><strong>640</strong><p>240 phantoms + 400 notes</p></div></div>
+      <p class="result-note">The note dataset is deliberately repetitive. Neither metric establishes clinical generalization. A genuine medical system requires appropriate clinical datasets, external validation, and approved lesion segmentation.</p>
+    </section>
+  </main>
+  <footer><div><strong>Multidisease<span class="accent">Lab</span></strong><p>Brain Stroke Detection & Multi-Disease Prediction System · Academic portfolio project</p></div><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

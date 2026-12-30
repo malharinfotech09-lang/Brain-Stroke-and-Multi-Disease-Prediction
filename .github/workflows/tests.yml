@@ -1,0 +1,26 @@
+name: Multidisease project tests
+on: [push, pull_request]
+jobs:
+  django:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python manage.py check
+      - run: python manage.py test tests
+        env:
+          TF_CPP_MIN_LOG_LEVEL: '2'
+          OPENBLAS_NUM_THREADS: '2'
+  browser-models:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node tests/frontend/model-parity.cjs
+      - run: node tests/frontend/processing.cjs

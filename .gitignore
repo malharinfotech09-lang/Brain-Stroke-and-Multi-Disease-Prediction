@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+db.sqlite3
+.env
+media/
+uploads/
+staticfiles/
+.coverage
+.pytest_cache/
+.DS_Store
+dataset/private/
+models/private/
+*.dcm
+*.nii
+*.nii.gz

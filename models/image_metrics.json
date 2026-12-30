@@ -1,0 +1,69 @@
+{
+  "test_records": 48,
+  "total_records": 240,
+  "test_groups": 48,
+  "report": {
+    "normal_brain": {
+      "precision": 0.631578947368421,
+      "recall": 0.7058823529411765,
+      "f1-score": 0.6666666666666666,
+      "support": 17.0
+    },
+    "hemorrhagic_stroke": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 16.0
+    },
+    "ischemic_stroke": {
+      "precision": 0.6153846153846154,
+      "recall": 0.5333333333333333,
+      "f1-score": 0.5714285714285714,
+      "support": 15.0
+    },
+    "accuracy": 0.75,
+    "macro avg": {
+      "precision": 0.7489878542510121,
+      "recall": 0.74640522875817,
+      "f1-score": 0.746031746031746,
+      "support": 48.0
+    },
+    "weighted avg": {
+      "precision": 0.7493252361673415,
+      "recall": 0.75,
+      "f1-score": 0.748015873015873,
+      "support": 48.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      12,
+      0,
+      5
+    ],
+    [
+      0,
+      16,
+      0
+    ],
+    [
+      7,
+      0,
+      8
+    ]
+  ],
+  "class_order": [
+    "normal_brain",
+    "hemorrhagic_stroke",
+    "ischemic_stroke"
+  ],
+  "macro_ovr_auroc": 0.8975063730281946,
+  "training_source": "synthetic_demo",
+  "epochs": 20,
+  "training_groups": 192,
+  "specificity_one_vs_rest": {
+    "normal_brain": 0.7741935483870968,
+    "hemorrhagic_stroke": 1.0,
+    "ischemic_stroke": 0.8484848484848485
+  }
+}

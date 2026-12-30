@@ -1,0 +1,9 @@
+{% extends 'diagnosis/base.html' %}
+{% block title %}Register · Multidisease Lab{% endblock %}
+{% block content %}
+<section class="auth panel">
+  <p class="eyebrow">Research workspace</p><h1>Create account</h1>
+  <form method="post">{% csrf_token %}{{ form.as_p }}<button class="button primary">Register</button></form>
+  <p>Already registered? <a href="{% url 'login' %}">Sign in</a>.</p>
+</section>
+{% endblock %}
